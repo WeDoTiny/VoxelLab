@@ -21,3 +21,7 @@ Date: 2026-12-30. Candidate: 0.1.0. Source archive: verified private Flow VoxelL
 4. Confirm maintainer rights and AI-generated source/Flow terms; MIT is first-party only. Dependency licensing requires applicable notices and obligations for any redistributed bits. All current installed notices were collected where present; optional platform packages need their own checks. No rights transfer or actual public publication.
 5. The CI definition and standalone tests were executed locally, not on GitHub Actions. No CI badge or claim of successful cloud CI.
 6. The requested 3D screenshot cannot be captured until actual browser runtime is validated.
+
+## Windows follow-up (2026-12-30)
+
+Windows npm ci, typecheck and production build passed. All 396 CPU checks passed. The owner confirmed interactive WebGL rendering, camera movement, three PNG exports and approximately 120 FPS while moving the camera. This supersedes the earlier missing Windows/UI smoke-test evidence; it is not a controlled GPU benchmark. Broader scientific and licensing gates remain unchanged.

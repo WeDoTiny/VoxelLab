@@ -85,3 +85,14 @@ until the maintainer has cleared the remaining rights and release gates.
 
 See `CONTRIBUTING.md`, `SECURITY.md` and `.github/workflows/ci.yml`.
 No repository or deployment was created by this preparation.
+
+## Windows verification (2026-12-30)
+
+- Clean installation and production build passed.
+- 396/396 CPU checks passed on Windows.
+- Interactive WebGL rendering, camera movement and PNG export confirmed.
+- Approximately 120 FPS reported during camera movement; not a controlled benchmark.
+
+![Architecture](docs/screenshots/architecture.png)
+![Alpine terrain](docs/screenshots/alpine.png)
+![Wireframe](docs/screenshots/wireframe.png)
