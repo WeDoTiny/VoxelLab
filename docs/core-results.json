@@ -1,0 +1,3053 @@
+{
+  "node": "v24.24.0",
+  "scope": "CPU fixture verification; timing and nominal bit depths are not physical GPU/16-bit/32-bit verification",
+  "total": 396,
+  "passed": 396,
+  "failed": [],
+  "rows": [
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "alpine",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "caves",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "archipelago",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "architecture",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "empty",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "solid",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "checker",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 8,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 16,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "flat_array",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "chunk_grid",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "svo",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "brickmap",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "svdag",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "sparse_hash",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "vdb_tree",
+      "category": "storage",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "none",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "palette",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "morton_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "delta_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "lz77",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "scene": "all-materials",
+      "bitDepth": 32,
+      "type": "bitplane_rle",
+      "category": "compression",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "none",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "palette",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "morton_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "delta_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "lz77",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 16,
+      "type": "bitplane_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "none",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "palette",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "morton_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "delta_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "lz77",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 24,
+      "type": "bitplane_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "none",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "palette",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "morton_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "delta_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "lz77",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "256-symbol",
+      "size": 32,
+      "type": "bitplane_rle",
+      "passed": true,
+      "mismatches": 0
+    },
+    {
+      "category": "mesh",
+      "scene": "corner",
+      "type": "surface_nets",
+      "triangles": 12,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "mesh",
+      "scene": "corner",
+      "type": "dual_contouring",
+      "triangles": 12,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "mesh",
+      "scene": "interior",
+      "type": "surface_nets",
+      "triangles": 12,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "mesh",
+      "scene": "interior",
+      "type": "dual_contouring",
+      "triangles": 12,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "mesh",
+      "scene": "solid",
+      "type": "surface_nets",
+      "triangles": 3072,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "mesh",
+      "scene": "solid",
+      "type": "dual_contouring",
+      "triangles": 3072,
+      "badEdges": 0,
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "resolution",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "resolution",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "preset",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "dataStructure",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "bitDepth",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "viewRadius",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "ioBandwidthMBs",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "seed",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "sliceY",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "activeTab",
+      "passed": true
+    },
+    {
+      "category": "config rejection",
+      "key": "wireframe",
+      "passed": true
+    },
+    {
+      "category": "valid config",
+      "passed": true
+    },
+    {
+      "category": "valid architecture",
+      "passed": true
+    },
+    {
+      "category": "unsafe architecture",
+      "passed": true
+    },
+    {
+      "category": "unsafe snapshot",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_flat_array",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_chunk_grid",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_svo",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_brickmap",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_svdag",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_sparse_hash",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "struct_vdb_tree",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_none",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_rle",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_palette",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_morton_rle",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_delta_rle",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_lz77",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "comp_bitplane_rle",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "temp_xor_rle",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "stream_packet",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "persistence_json",
+      "passed": true
+    },
+    {
+      "category": "built-in lab audit",
+      "id": "mutation_physics",
+      "passed": true
+    }
+  ]
+}

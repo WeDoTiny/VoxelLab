@@ -1,0 +1,11 @@
+{
+  "files": 21,
+  "patterns": [
+    "credential assignment",
+    "credential format",
+    "dynamic execution",
+    "direct network request"
+  ],
+  "hits": [],
+  "scope": "pattern-based first-party screen; not execution or comprehensive vulnerability assessment"
+}

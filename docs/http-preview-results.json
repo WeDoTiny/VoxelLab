@@ -1,0 +1,16 @@
+{
+  "scope": "HTTP smoke only, browser execution not tested",
+  "entryStatus": 200,
+  "assets": [
+    {
+      "path": "./assets/index-62d_mNjy.js",
+      "status": 200,
+      "bytes": 1425819
+    },
+    {
+      "path": "./assets/index-BbL5d3YB.css",
+      "status": 200,
+      "bytes": 44179
+    }
+  ]
+}

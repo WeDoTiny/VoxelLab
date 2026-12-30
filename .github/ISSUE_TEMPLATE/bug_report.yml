@@ -1,0 +1,16 @@
+name: Bug report
+description: Report a reproducible defect in VoxelLab
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps
+      description: Include version, seed, scene, resolution, algorithm, browser and OS.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+    validations:
+      required: true

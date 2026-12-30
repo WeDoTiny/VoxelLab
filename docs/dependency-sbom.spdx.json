@@ -1,0 +1,3448 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "@wedotiny/voxellab@0.1.0",
+  "documentNamespace": "http://spdx.org/spdxdocs/@wedotiny%2fvoxellab-0.1.0-b2c08144-5b4d-4237-a555-3d8719169092",
+  "creationInfo": {
+    "created": "2026-12-30T16:44:33.011Z",
+    "creators": [
+      "Tool: npm/cli-11.21.3"
+    ]
+  },
+  "documentDescribes": [
+    "SPDXRef-Package-wedotiny.voxellab-0.1.0"
+  ],
+  "packages": [
+    {
+      "name": "@wedotiny/voxellab",
+      "SPDXID": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "versionInfo": "0.1.0",
+      "packageFileName": "",
+      "description": "Browser-based voxel research and benchmark laboratory",
+      "primaryPackagePurpose": "LIBRARY",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40wedotiny/voxellab@0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "@babel/runtime",
+      "SPDXID": "SPDXRef-Package-babel.runtime-7.29.20",
+      "versionInfo": "7.29.20",
+      "packageFileName": "node_modules/@babel/runtime",
+      "description": "babel's modular runtime helpers",
+      "downloadLocation": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://babel.dev/docs/en/next/babel-runtime",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40babel/runtime@7.29.20"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "43bb907974765dfbaf12b559a643d047bd500c8b90ee33420e01110fc2562d6c9111c363dcc1879edf0332cb493e50a7c31e52c0d703b20ed907fe46a9c5be2d"
+        }
+      ]
+    },
+    {
+      "name": "@dimforge/rapier3d-compat",
+      "SPDXID": "SPDXRef-Package-dimforge.rapier3d-compat-0.21.0",
+      "versionInfo": "0.21.0",
+      "packageFileName": "node_modules/@dimforge/rapier3d-compat",
+      "description": "3-dimensional physics engine in Rust - official JS bindings. Compatibility package with inlined webassembly as base64.",
+      "downloadLocation": "https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.21.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://rapier.rs",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40dimforge/rapier3d-compat@0.21.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "b429751cf1b03a19f968241b82a59b387f8dc7fe5f9ebdc83c09f342e47bcc8842feb6aa8b6cb10ba2e1bd9aa3748d84979850818e510c0c03ac08c08b615d3c"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/gen-mapping",
+      "SPDXID": "SPDXRef-Package-jridgewell.gen-mapping-0.3.13",
+      "versionInfo": "0.3.13",
+      "packageFileName": "node_modules/@jridgewell/gen-mapping",
+      "description": "Generate source maps",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/gen-mapping@0.3.13"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "da492dffb9e227a32010fc45d1b61d43a7ad65a03e7d0bc370b29c921cb5c8840ecdaa0a8c10634a3eb7fda2d58d8137aa146de5dbccfae5327c283a50a0816c"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/remapping",
+      "SPDXID": "SPDXRef-Package-jridgewell.remapping-2.3.5",
+      "versionInfo": "2.3.5",
+      "packageFileName": "node_modules/@jridgewell/remapping",
+      "description": "Remap sequential sourcemaps through transformations to point at the original source code",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/remapping",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/remapping@2.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "2c8f6effe95a606e03b354c3292256d983eb22571560ec22d9f502eb1078de5b9e0a383157895f7ce0990ad605887e9334e5feb50297c7ded3e082876e1c8711"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/resolve-uri",
+      "SPDXID": "SPDXRef-Package-jridgewell.resolve-uri-3.1.3",
+      "versionInfo": "3.1.3",
+      "packageFileName": "node_modules/@jridgewell/resolve-uri",
+      "description": "Resolve a URI relative to an optional base URI",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/resolve-uri@3.1.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "9614ed8eda0402b5818e2b26b5f4bbeb54bd1e5ca7fa7219a8e6556286755e7f363cc34c56793e8e3fcd842e1f017193b3bc9d38d709891e6fc90053303bb6ee"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/sourcemap-codec",
+      "SPDXID": "SPDXRef-Package-jridgewell.sourcemap-codec-1.6.0",
+      "versionInfo": "1.6.0",
+      "packageFileName": "node_modules/@jridgewell/sourcemap-codec",
+      "description": "Encode/decode sourcemap mappings",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "4fb8dffb9ce0b191f0349e25bd0eff69ecdbca4d27357fb32555a998703b558b04c7b6bbaabe5183921bb4916a920cdee58dacaeeab545463c43cdfb39dee217"
+        }
+      ]
+    },
+    {
+      "name": "@jridgewell/trace-mapping",
+      "SPDXID": "SPDXRef-Package-jridgewell.trace-mapping-0.3.31",
+      "versionInfo": "0.3.31",
+      "packageFileName": "node_modules/@jridgewell/trace-mapping",
+      "description": "Trace the original position through a source map",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40jridgewell/trace-mapping@0.3.31"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "cf3351f9275048327373c8e869e3fc410a0242bf0db98c76748232b65d507811191c9f6e5ba85e6ecad881bcfc849c1441aa374d608cb667d5f0dbb5b7038b03"
+        }
+      ]
+    },
+    {
+      "name": "@mediapipe/tasks-vision",
+      "SPDXID": "SPDXRef-Package-mediapipe.tasks-vision-0.10.17",
+      "versionInfo": "0.10.17",
+      "packageFileName": "node_modules/@mediapipe/tasks-vision",
+      "description": "MediaPipe Vision Tasks",
+      "downloadLocation": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.17.tgz",
+      "filesAnalyzed": false,
+      "homepage": "http://mediapipe.dev",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40mediapipe/tasks-vision@0.10.17"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "099595feae934def2d6bad5c6578df9e71ec7d621d1619acd3733d4fb0a7779cb699da72949334ac5d6a46afb0b1055130bcf53983d510153da61d81c7c731ae"
+        }
+      ]
+    },
+    {
+      "name": "@monogrid/gainmap-js",
+      "SPDXID": "SPDXRef-Package-monogrid.gainmap-js-3.7.5",
+      "versionInfo": "3.7.5",
+      "packageFileName": "node_modules/@monogrid/gainmap-js",
+      "description": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map",
+      "downloadLocation": "https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/MONOGRID/gainmap-js#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40monogrid/gainmap-js@3.7.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "2d7d102b7fef1d28430eaeb48360f15aad887866ba9b675804e9696c31c9ededf93ca294bf13529d49e815ecca35ecc6c4a67e1d41273ca6a9139b31de71bdde"
+        }
+      ]
+    },
+    {
+      "name": "@oxc-project/types",
+      "SPDXID": "SPDXRef-Package-oxc-project.types-0.164.0",
+      "versionInfo": "0.164.0",
+      "packageFileName": "node_modules/@oxc-project/types",
+      "description": "Types for Oxc AST nodes",
+      "downloadLocation": "https://registry.npmjs.org/@oxc-project/types/-/types-0.164.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://oxc.rs",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40oxc-project/types@0.164.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "d498c470fef41dec56c2ac95729ac09639267ae3ee5f8e796b2894aea9db5c4b7735e37f374faac429259f71b2c1c73277adb94df9aba98de7c282f228eeabea"
+        }
+      ]
+    },
+    {
+      "name": "@react-three/drei",
+      "SPDXID": "SPDXRef-Package-react-three.drei-10.7.9",
+      "versionInfo": "10.7.9",
+      "packageFileName": "node_modules/@react-three/drei",
+      "description": "useful add-ons for react-three-fiber",
+      "downloadLocation": "https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/drei",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40react-three/drei@10.7.9"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "c0fe18ea8e7c2858be853d7309f8c96ab46d3c24fa596fe5a39dd632203f682391b94bc1cd6f75e97b02b5a767201d4a07edc840d70353925e561fe061bf0c63"
+        }
+      ]
+    },
+    {
+      "name": "@react-three/fiber",
+      "SPDXID": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "versionInfo": "9.8.2",
+      "packageFileName": "node_modules/@react-three/fiber",
+      "description": "A React renderer for Threejs",
+      "downloadLocation": "https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/react-three-fiber#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40react-three/fiber@9.8.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "eacd1e8f0d1b4f59b243f68b2ee81c8a5f3fcc198d9e71f0fc0212585d727c32cec5f5f7c986934bed089292484c49e6fd248c2edc637ba0890edd22e56bb54b"
+        }
+      ]
+    },
+    {
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "SPDXID": "SPDXRef-Package-rolldown.binding-linux-x64-gnu-1.6.0",
+      "versionInfo": "1.6.0",
+      "packageFileName": "node_modules/@rolldown/binding-linux-x64-gnu",
+      "description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
+      "downloadLocation": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.6.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://rolldown.rs/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40rolldown/binding-linux-x64-gnu@1.6.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "63d45eedee1a55f03f95f81531b6cc6fdf83d9de24673aa7233d44a5f337f1a9c8bb3d9f1354e426dfb5e37a1763baaf3a4fa5c9507196305759a5917546650a"
+        }
+      ]
+    },
+    {
+      "name": "@rolldown/pluginutils",
+      "SPDXID": "SPDXRef-Package-rolldown.pluginutils-1.1.2",
+      "versionInfo": "1.1.2",
+      "packageFileName": "node_modules/@rolldown/pluginutils",
+      "description": "Plugin utilities for Rolldown",
+      "downloadLocation": "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.1.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/rolldown/plugins/tree/main/packages/pluginutils#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40rolldown/pluginutils@1.1.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "f6bd5c0ed0f44f134117d955a16dd78f6f71cbe2beeb9f35c3848dfbec29a820e9f8f1bb8ba84bd6253a1f7a71cb450b900a402da867e2cf2ebcdfc0b0a00858"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/node",
+      "SPDXID": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/@tailwindcss/node",
+      "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
+      "downloadLocation": "https://registry.npmjs.org/@tailwindcss/node/-/node-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://tailwindcss.com",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/node@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "c93e7717357891ed1caff060b83c6158ca66e4c26ed4eda6bb393eb4ac3a94a1e338302c600ac16d6c056c989a92c7f316fd6da643bd4071b399fb358494faea"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide",
+      "SPDXID": "SPDXRef-Package-tailwindcss.oxide-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/@tailwindcss/oxide",
+      "downloadLocation": "https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "3f29ea18b66c66fc0cf6da83fc253190e21fc9de8ae5e959d8ca286aecc9af23ff52a5d8822df261bb6ddcdd177be30757f78528f1500847c8280aa5012d4206"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-linux-x64-gnu",
+      "SPDXID": "SPDXRef-Package-tailwindcss.oxide-linux-x64-gnu-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/@tailwindcss/oxide-linux-x64-gnu",
+      "downloadLocation": "https://registry.npmjs.org/@tailwindcss/oxide-linux-x64-gnu/-/oxide-linux-x64-gnu-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-linux-x64-gnu@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "e2ec50bed06f3ee21d975dd67d4063f713191c7d783ed1d9f0e65db4b99dc83b46ebab026b5b79f7d3594fe8da82453346d5a1bae975a91650d67009b1c5cde6"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/oxide-wasm32-wasi",
+      "SPDXID": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi",
+      "downloadLocation": "https://registry.npmjs.org/@tailwindcss/oxide-wasm32-wasi/-/oxide-wasm32-wasi-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/oxide-wasm32-wasi@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "3898459a511f77332bf9abc009d8b8d113ed9e45b407a857cb12fff2bfad9c41c15998e2dfa098463117aebbe0066698b03de810e06ac181512ac62fcc57bb07"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/core",
+      "SPDXID": "SPDXRef-Package-emnapi.core-1.11.3",
+      "versionInfo": "1.11.3",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/core",
+      "description": "emnapi core",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/toyobayashi/emnapi#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/core@1.11.3"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/runtime",
+      "SPDXID": "SPDXRef-Package-emnapi.runtime-1.11.3",
+      "versionInfo": "1.11.3",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/runtime",
+      "description": "emnapi runtime",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/toyobayashi/emnapi#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/runtime@1.11.3"
+        }
+      ]
+    },
+    {
+      "name": "@emnapi/wasi-threads",
+      "SPDXID": "SPDXRef-Package-emnapi.wasi-threads-1.2.3",
+      "versionInfo": "1.2.3",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@emnapi/wasi-threads",
+      "description": "WASI threads proposal implementation in JavaScript",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/toyobayashi/emnapi#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40emnapi/wasi-threads@1.2.3"
+        }
+      ]
+    },
+    {
+      "name": "@napi-rs/wasm-runtime",
+      "SPDXID": "SPDXRef-Package-napi-rs.wasm-runtime-1.2.2",
+      "versionInfo": "1.2.2",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@napi-rs/wasm-runtime",
+      "description": "Runtime and polyfill for wasm targets",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "https://napi.rs/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40napi-rs/wasm-runtime@1.2.2"
+        }
+      ]
+    },
+    {
+      "name": "@tybys/wasm-util",
+      "SPDXID": "SPDXRef-Package-tybys.wasm-util-0.10.3",
+      "versionInfo": "0.10.3",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/@tybys/wasm-util",
+      "description": "WASI polyfill for browser and some wasm util",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tybys/wasm-util@0.10.3"
+        }
+      ]
+    },
+    {
+      "name": "tslib",
+      "SPDXID": "SPDXRef-Package-tslib-2.8.1",
+      "versionInfo": "2.8.1",
+      "packageFileName": "node_modules/@tailwindcss/oxide-wasm32-wasi/node_modules/tslib",
+      "description": "Runtime library for TypeScript helper functions",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "homepage": "https://www.typescriptlang.org/",
+      "licenseDeclared": "0BSD",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tslib@2.8.1"
+        }
+      ]
+    },
+    {
+      "name": "@tailwindcss/vite",
+      "SPDXID": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/@tailwindcss/vite",
+      "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
+      "downloadLocation": "https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://tailwindcss.com",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tailwindcss/vite@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "0423626346b566374e1d5ab0ee4c9bed4ef60707cc17775f52e37eb50b0b5a4cbf27924e23fafb69b89b8255dfca0ad98553bfdeedd5f84db992429378c91769"
+        }
+      ]
+    },
+    {
+      "name": "@tweenjs/tween.js",
+      "SPDXID": "SPDXRef-Package-tweenjs.tween.js-23.1.3",
+      "versionInfo": "23.1.3",
+      "packageFileName": "node_modules/@tweenjs/tween.js",
+      "description": "Simple and fast tweening engine with optimised Robert Penner's equations.",
+      "downloadLocation": "https://registry.npmjs.org/@tweenjs/tween.js/-/tween.js-23.1.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/tweenjs/tween.js",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40tweenjs/tween.js@23.1.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "bc99afbf017162e1a71766b146d3d8a1c6a0e8295b6f9612ee42cbf923bf4de545cc7a83216acd298b5cb0f3226e30f1f4ef9bbbea6c032f4d29f5a495ab2c50"
+        }
+      ]
+    },
+    {
+      "name": "@types/draco3d",
+      "SPDXID": "SPDXRef-Package-types.draco3d-1.4.10",
+      "versionInfo": "1.4.10",
+      "packageFileName": "node_modules/@types/draco3d",
+      "description": "TypeScript definitions for draco3d",
+      "downloadLocation": "https://registry.npmjs.org/@types/draco3d/-/draco3d-1.4.10.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/draco3d",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/draco3d@1.4.10"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "017db68e9f18ef0c1a060022c5a4af9281b833ff8f940726dd0b38396f324fd0cce3152958a78584bb9e4c0c99177f69be201d70375e2680026a988071ea8d73"
+        }
+      ]
+    },
+    {
+      "name": "@types/offscreencanvas",
+      "SPDXID": "SPDXRef-Package-types.offscreencanvas-2019.7.3",
+      "versionInfo": "2019.7.3",
+      "packageFileName": "node_modules/@types/offscreencanvas",
+      "description": "TypeScript definitions for offscreencanvas",
+      "downloadLocation": "https://registry.npmjs.org/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/offscreencanvas",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/offscreencanvas@2019.7.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "89e5e262681245750378e9ed135227c635b2bc47a56463fadccf9c1aeaaeb912ee20a293d68b279178f17aff41eddd675d2ba0e6fa6e9f1fa03656d5c4c942f4"
+        }
+      ]
+    },
+    {
+      "name": "@types/react",
+      "SPDXID": "SPDXRef-Package-types.react-19.3.4",
+      "versionInfo": "19.3.4",
+      "packageFileName": "node_modules/@types/react",
+      "description": "TypeScript definitions for react",
+      "downloadLocation": "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/react@19.3.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "4fec994e180d4d9ddf6dd8fcdaf51964c3bc26d1dde988875c785deb92e42328bcc2b5a6737acc5e042c14cd0cec0a8daa4afe03462fbe0f7e0e8e8c94ae466c"
+        }
+      ]
+    },
+    {
+      "name": "@types/react-dom",
+      "SPDXID": "SPDXRef-Package-types.react-dom-19.3.0",
+      "versionInfo": "19.3.0",
+      "packageFileName": "node_modules/@types/react-dom",
+      "description": "TypeScript definitions for react-dom",
+      "downloadLocation": "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-dom",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/react-dom@19.3.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "648edb538da66575ca1e7fea34b130d88adb888354ed7e7ebdf81d8b10479023696165e32a07d0fcffaec866f90a338b07d51c9d37a0debca542d5768729b8e1"
+        }
+      ]
+    },
+    {
+      "name": "@types/react-reconciler",
+      "SPDXID": "SPDXRef-Package-types.react-reconciler-0.28.9",
+      "versionInfo": "0.28.9",
+      "packageFileName": "node_modules/@types/react-reconciler",
+      "description": "TypeScript definitions for react-reconciler",
+      "downloadLocation": "https://registry.npmjs.org/@types/react-reconciler/-/react-reconciler-0.28.9.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-reconciler",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/react-reconciler@0.28.9"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "1c73379f1c94677cc0ca55fc644cab0cd7765d93a74340f95dfba7245e452d09d96c71d8ab8516bd6d507de950357bf5202364c1885fc63c1f9ea8af601e9b16"
+        }
+      ]
+    },
+    {
+      "name": "@types/stats.js",
+      "SPDXID": "SPDXRef-Package-types.stats.js-0.17.4",
+      "versionInfo": "0.17.4",
+      "packageFileName": "node_modules/@types/stats.js",
+      "description": "TypeScript definitions for stats.js",
+      "downloadLocation": "https://registry.npmjs.org/@types/stats.js/-/stats.js-0.17.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/stats.js",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/stats.js@0.17.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "8c806f5964a10af941a8134866dd0a02c856a6f4a3864c2412ee1951c012a00be19ab800508dadd5d5eb8d22f8c5754b0781739cfac8b17de7297165fc3b78bc"
+        }
+      ]
+    },
+    {
+      "name": "@types/three",
+      "SPDXID": "SPDXRef-Package-types.three-0.188.0",
+      "versionInfo": "0.188.0",
+      "packageFileName": "node_modules/@types/three",
+      "description": "TypeScript definitions for three",
+      "downloadLocation": "https://registry.npmjs.org/@types/three/-/three-0.188.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/three",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/three@0.188.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "dd7e901e0fe2b0dd5ef650952abda7aca193498436d23daa467d583033898b544ad9f22919aac3e97e93e7eb3ea384ebec397a638186e9f2cacd2ef45104c9cf"
+        }
+      ]
+    },
+    {
+      "name": "@types/webxr",
+      "SPDXID": "SPDXRef-Package-types.webxr-0.5.24",
+      "versionInfo": "0.5.24",
+      "packageFileName": "node_modules/@types/webxr",
+      "description": "TypeScript definitions for webxr",
+      "downloadLocation": "https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/webxr",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40types/webxr@0.5.24"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "87c7e011dfc3a684bd081ae31105d1f9d203adaa290047eee30615358dad10fc24eb4b2d3d686f64c7f8168a3915a92e43b1c56686bc59c79a5857abbcad8ebe"
+        }
+      ]
+    },
+    {
+      "name": "@use-gesture/core",
+      "SPDXID": "SPDXRef-Package-use-gesture.core-10.3.1",
+      "versionInfo": "10.3.1",
+      "packageFileName": "node_modules/@use-gesture/core",
+      "description": "Core engine for receiving gestures",
+      "downloadLocation": "https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://use-gesture.netlify.app",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40use-gesture/core@10.3.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "59c20d883b7c5a3a817545f27b6e5a9c788dc4f73454eae54fc17a2cb914e9cc9cace1940f263fcb2166b20de4f22e4e2efbf6e6595cd100b8e46851fc2f2597"
+        }
+      ]
+    },
+    {
+      "name": "@use-gesture/react",
+      "SPDXID": "SPDXRef-Package-use-gesture.react-10.3.1",
+      "versionInfo": "10.3.1",
+      "packageFileName": "node_modules/@use-gesture/react",
+      "description": "React target for @use-gesture",
+      "downloadLocation": "https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://use-gesture.netlify.app",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40use-gesture/react@10.3.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "632d7dcba3b6189abc7fb0877fb2f49f12fc6dfe0f6423da54e0a026bbac39e1476352ef1e06179e69d783a3798b00276e06d90838e8eb44a233a20f262f42e6"
+        }
+      ]
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "SPDXID": "SPDXRef-Package-vitejs.plugin-react-6.4.0",
+      "versionInfo": "6.4.0",
+      "packageFileName": "node_modules/@vitejs/plugin-react",
+      "description": "The default Vite plugin for React projects",
+      "downloadLocation": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.4.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/%40vitejs/plugin-react@6.4.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5363a7d6411bbe5e8bf6892bf26e45313c189b0fc55914ad9e88830c9d0bad0157ecc970962c1a6ae0fcc6507009119cf8672aa8d77299c29dd1f743a409db7f"
+        }
+      ]
+    },
+    {
+      "name": "base64-js",
+      "SPDXID": "SPDXRef-Package-base64-js-1.5.1",
+      "versionInfo": "1.5.1",
+      "packageFileName": "node_modules/base64-js",
+      "description": "Base64 encoding/decoding in pure JS",
+      "downloadLocation": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/beatgammit/base64-js",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/base64-js@1.5.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "00aa5a6251e7f2de1255b3870b2f9be7e28a82f478bebb03f2f6efadb890269b3b7ca0d3923903af2ea38b4ad42630b49336cd78f2f0cf1abc8b2a68e35a9e58"
+        }
+      ]
+    },
+    {
+      "name": "bidi-js",
+      "SPDXID": "SPDXRef-Package-bidi-js-1.1.0",
+      "versionInfo": "1.1.0",
+      "packageFileName": "node_modules/bidi-js",
+      "description": "A JavaScript implementation of the Unicode Bidirectional Algorithm",
+      "downloadLocation": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/bidi-js@1.1.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "7d7d4e9e4d2d7553c2ee86cf581e446c9d73ecd5612eae26db164bab6617064c7331720646934c53cf27d043e05ac78a975d89ef35eceeaac3c4f2b8b11b367e"
+        }
+      ]
+    },
+    {
+      "name": "buffer",
+      "SPDXID": "SPDXRef-Package-buffer-6.0.3",
+      "versionInfo": "6.0.3",
+      "packageFileName": "node_modules/buffer",
+      "description": "Node.js Buffer API, for the browser",
+      "downloadLocation": "https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/feross/buffer",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/buffer@6.0.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "153882a4dc6dc226591c465b71b4c87198c44552029fdcaafe90c591397de7f031cc3d6768172d37b60eebcae233f80b48363bb1dacc6f2f21a1f00362ebaa38"
+        }
+      ]
+    },
+    {
+      "name": "camera-controls",
+      "SPDXID": "SPDXRef-Package-camera-controls-3.1.2",
+      "versionInfo": "3.1.2",
+      "packageFileName": "node_modules/camera-controls",
+      "downloadLocation": "https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/camera-controls@3.1.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "c64c5fa46d84099e96c39ffdfa47f899f835544600a1ef5a0d263e230174504b3ba84cf0cb469545fb3682b2262040acfcfa01b5616b87b457b109301bddb624"
+        }
+      ]
+    },
+    {
+      "name": "cross-env",
+      "SPDXID": "SPDXRef-Package-cross-env-7.0.3",
+      "versionInfo": "7.0.3",
+      "packageFileName": "node_modules/cross-env",
+      "description": "Run scripts that set and use environment variables across platforms",
+      "downloadLocation": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/kentcdodds/cross-env#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cross-env@7.0.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "fbf1ca77a1207100891a1d8f4a366e522b50050ca72a8af8c2b15b460e03b40812d5a58efa0539db1a47eccf52706817498980552f5b209f04cee686c34a0d03"
+        }
+      ]
+    },
+    {
+      "name": "cross-spawn",
+      "SPDXID": "SPDXRef-Package-cross-spawn-7.1.2",
+      "versionInfo": "7.1.2",
+      "packageFileName": "node_modules/cross-spawn",
+      "description": "Cross platform child_process#spawn and child_process#spawnSync",
+      "downloadLocation": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/moxystudio/node-cross-spawn",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cross-spawn@7.1.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
+        }
+      ]
+    },
+    {
+      "name": "csstype",
+      "SPDXID": "SPDXRef-Package-csstype-3.2.4",
+      "versionInfo": "3.2.4",
+      "packageFileName": "node_modules/csstype",
+      "description": "Strict TypeScript and Flow types for style based on MDN data",
+      "downloadLocation": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/csstype@3.2.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "3e829aa0fcd06a99c4a2a5129c7c75bba5ba92ef0254480ab27a669b35379b59f09227693c143c57f66adbe6d636bb0e2a828bc1319d6f1eb117b0573f5ccb55"
+        }
+      ]
+    },
+    {
+      "name": "detect-gpu",
+      "SPDXID": "SPDXRef-Package-detect-gpu-5.0.70",
+      "versionInfo": "5.0.70",
+      "packageFileName": "node_modules/detect-gpu",
+      "description": "Classify GPU's based on their benchmark score in order to provide an adaptive experience.",
+      "downloadLocation": "https://registry.npmjs.org/detect-gpu/-/detect-gpu-5.0.70.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/detect-gpu#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/detect-gpu@5.0.70"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6ea7ab10fd44b1eea7b77ac59303e719bb1417d6b8abe80c9a94d554e133a02c9e09cfb2eff46f267419271d49c2181023936d8342a06adf14bbb5e906a9f3d7"
+        }
+      ]
+    },
+    {
+      "name": "detect-libc",
+      "SPDXID": "SPDXRef-Package-detect-libc-2.1.2",
+      "versionInfo": "2.1.2",
+      "packageFileName": "node_modules/detect-libc",
+      "description": "Node.js module to detect the C standard library (libc) implementation family and version",
+      "downloadLocation": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/detect-libc@2.1.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "06d8f604e38ef37a375b21f9f5ef0c817b3111055c6ab9143a9118aee6c1d2eaf09cdd74c90dfae2bb22072535d67665a966199b4e62fe87fb8a8e26ce2841b5"
+        }
+      ]
+    },
+    {
+      "name": "draco3d",
+      "SPDXID": "SPDXRef-Package-draco3d-1.5.9",
+      "versionInfo": "1.5.9",
+      "packageFileName": "node_modules/draco3d",
+      "description": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics.",
+      "downloadLocation": "https://registry.npmjs.org/draco3d/-/draco3d-1.5.9.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/draco3d@1.5.9"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "32a0b47807d6e603c04c6637180048c855a91f0743180c9ec1375e93947f7be9a123d64350c29bda64c39133145b4f959bb6a7f93844314a29dfeb2f4bbd94ba"
+        }
+      ]
+    },
+    {
+      "name": "enhanced-resolve",
+      "SPDXID": "SPDXRef-Package-enhanced-resolve-5.27.3",
+      "versionInfo": "5.27.3",
+      "packageFileName": "node_modules/enhanced-resolve",
+      "description": "Offers a async require.resolve function. It's highly configurable.",
+      "downloadLocation": "https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.27.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/webpack/enhanced-resolve#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/enhanced-resolve@5.27.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "d8d8df8846fdae741dc1846b89b32c38acbe5d5ee90ace2d330dc8aea99d7f0eab7b8747c4675392b6dd5c7e7891d90ecb648e3cdd7dd4e44f0e958de0af7341"
+        }
+      ]
+    },
+    {
+      "name": "fdir",
+      "SPDXID": "SPDXRef-Package-fdir-6.5.0",
+      "versionInfo": "6.5.0",
+      "packageFileName": "node_modules/fdir",
+      "description": "The fastest directory crawler & globbing alternative to glob, fast-glob, & tiny-glob. Crawls 1m files in < 1s",
+      "downloadLocation": "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/thecodrr/fdir#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fdir@6.5.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "b486d8b596ee70eb340511aa3c992c84951874bf920c7edd54cf208f2f84469dd60148cb105244fb4da46a7c87b708d63a7c2b298062c0098cd29e242c90275e"
+        }
+      ]
+    },
+    {
+      "name": "fflate",
+      "SPDXID": "SPDXRef-Package-fflate-0.8.4",
+      "versionInfo": "0.8.4",
+      "packageFileName": "node_modules/fflate",
+      "description": "High performance (de)compression in an 8kB package",
+      "downloadLocation": "https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://101arrowz.github.io/fflate",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fflate@0.8.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "df5ccb8ce79426ab0fbc56de1f8d87b496d6b03d72ba8aa6c7caa406bdf8ac2ec56d66cdf11f30745c9da172dc4f6cccf8b8ce757671510e9eee572e6f9beea1"
+        }
+      ]
+    },
+    {
+      "name": "glsl-noise",
+      "SPDXID": "SPDXRef-Package-glsl-noise-0.0.0",
+      "versionInfo": "0.0.0",
+      "packageFileName": "node_modules/glsl-noise",
+      "description": "webgl-noise shaders ported to work with glslify",
+      "downloadLocation": "https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/glsl-noise@0.0.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6ff64217a6a67c051bedd24cfccc51b3b01eb5011a858cc9f0fb607eb98476dc3abb218eafe6521ad823166ea67ec064c49e1dd96ee483e365ab3aaf9f705cd3"
+        }
+      ]
+    },
+    {
+      "name": "graceful-fs",
+      "SPDXID": "SPDXRef-Package-graceful-fs-4.2.12",
+      "versionInfo": "4.2.12",
+      "packageFileName": "node_modules/graceful-fs",
+      "description": "A drop-in replacement for fs, making various improvements.",
+      "downloadLocation": "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "BlueOak-1.0.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/graceful-fs@4.2.12"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "8aec86176138a1a7d07cfb11ac6db0b58d882eea4c86fb5dae1cebc41fb455c8ec3e948fb6da5f61d8e71851ac4e2e4c6891632358ce2873d0e944db4e3f5303"
+        }
+      ]
+    },
+    {
+      "name": "hls.js",
+      "SPDXID": "SPDXRef-Package-hls.js-1.7.5",
+      "versionInfo": "1.7.5",
+      "packageFileName": "node_modules/hls.js",
+      "description": "JavaScript HLS client using MediaSourceExtension",
+      "downloadLocation": "https://registry.npmjs.org/hls.js/-/hls.js-1.7.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/video-dev/hls.js",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/hls.js@1.7.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "41e13bf9e0b87d0e4ba1e51b7e0f3ab5fe8ce4dafd2cc3ccb51091378d92b0a33b0002868cd50b1459567ca94d643b416c5066c10f1533fa4a21cc7b4ef344e6"
+        }
+      ]
+    },
+    {
+      "name": "ieee754",
+      "SPDXID": "SPDXRef-Package-ieee754-1.2.1",
+      "versionInfo": "1.2.1",
+      "packageFileName": "node_modules/ieee754",
+      "description": "Read/write IEEE754 floating point numbers from/to a Buffer or array-like object",
+      "downloadLocation": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ieee754@1.2.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "75ccaa843bd7d42e3a95765c56a0a92be16d31141574830debf0dfe63b36ce8b94b2a1bb23ab05c62b480beeca60adbd29d5ce2c776ef732f8b059e85509ea68"
+        }
+      ]
+    },
+    {
+      "name": "immediate",
+      "SPDXID": "SPDXRef-Package-immediate-3.0.6",
+      "versionInfo": "3.0.6",
+      "packageFileName": "node_modules/immediate",
+      "description": "A cross browser microtask library",
+      "downloadLocation": "https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/immediate@3.0.6"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5d7385b72a838cd0c043155f631b85ee0f4897f21b5a69a5420d8c60a387f04c484f5aa0eb1738cf24b71da10401382cd5bb5fcf1ab5e5c894898ee08d25d119"
+        }
+      ]
+    },
+    {
+      "name": "is-promise",
+      "SPDXID": "SPDXRef-Package-is-promise-2.2.2",
+      "versionInfo": "2.2.2",
+      "packageFileName": "node_modules/is-promise",
+      "description": "Test whether an object looks like a promises-a+ promise",
+      "downloadLocation": "https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/is-promise@2.2.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "fa53f8ffa94a5017d08d9da97714e166f2d401a7e665bf0e03115bf175ed890992df920d82bf3985d386a04b35db87b3d450a7649b7a8dabbf4fe6a5879f1015"
+        }
+      ]
+    },
+    {
+      "name": "isexe",
+      "SPDXID": "SPDXRef-Package-isexe-2.0.0",
+      "versionInfo": "2.0.0",
+      "packageFileName": "node_modules/isexe",
+      "description": "Minimal module to check if a file is executable.",
+      "downloadLocation": "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/isaacs/isexe#readme",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/isexe@2.0.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "447c4c2e9f659ca1c61d19e0f5016144231b600715a67ebdb2648672addfdfac638155564e18f8aaa2db4cb96aed2b23f01f9f210d44b8210623694ab3241e23"
+        }
+      ]
+    },
+    {
+      "name": "its-fine",
+      "SPDXID": "SPDXRef-Package-its-fine-2.1.1",
+      "versionInfo": "2.1.1",
+      "packageFileName": "node_modules/its-fine",
+      "description": "A collection of escape hatches for React.",
+      "downloadLocation": "https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/its-fine",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/its-fine@2.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "0b96685647aa4add008ded2dcc448efa24ff110a4d14d2f7f4690fee60800ada195050fa19cc9eac50abea4a7466d8882385bd1e8624638f12a32e7113fb872b"
+        }
+      ]
+    },
+    {
+      "name": "jiti",
+      "SPDXID": "SPDXRef-Package-jiti-2.7.0",
+      "versionInfo": "2.7.0",
+      "packageFileName": "node_modules/jiti",
+      "description": "Runtime typescript and ESM support for Node.js",
+      "downloadLocation": "https://registry.npmjs.org/jiti/-/jiti-2.7.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jiti@2.7.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "002ffb2687c9bd91abae779635a12725e38b531f89946b7bb4d6b4c198913d3e0c635c267ca8eddbee8eda9daecf6fac92597c39966624c36a7a47bb90a6cd81"
+        }
+      ]
+    },
+    {
+      "name": "lie",
+      "SPDXID": "SPDXRef-Package-lie-3.3.0",
+      "versionInfo": "3.3.0",
+      "packageFileName": "node_modules/lie",
+      "description": "A basic but performant promise implementation",
+      "downloadLocation": "https://registry.npmjs.org/lie/-/lie-3.3.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lie@3.3.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "51a88c27379646512e8f302ec392e8918d4be5e70d41864a7e6c99f4bef00c76ffa797ad29ac5786884172bc341186f2f86fcd039daf452378377f5dc47008c1"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss",
+      "SPDXID": "SPDXRef-Package-lightningcss-1.33.0",
+      "versionInfo": "1.33.0",
+      "packageFileName": "node_modules/lightningcss",
+      "description": "A CSS parser, transformer, and minifier written in Rust",
+      "downloadLocation": "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss@1.33.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5a4503ae88ee26cd3192019fdae756c5adf21814713edc54901efd8ba68264b46073b3ccf1f65ef53a2c7cf0dcbc4a5065bb850129c762644b04b51b98b38820"
+        }
+      ]
+    },
+    {
+      "name": "lightningcss-linux-x64-gnu",
+      "SPDXID": "SPDXRef-Package-lightningcss-linux-x64-gnu-1.33.0",
+      "versionInfo": "1.33.0",
+      "packageFileName": "node_modules/lightningcss-linux-x64-gnu",
+      "description": "A CSS parser, transformer, and minifier written in Rust",
+      "downloadLocation": "https://registry.npmjs.org/lightningcss-linux-x64-gnu/-/lightningcss-linux-x64-gnu-1.33.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lightningcss-linux-x64-gnu@1.33.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6abf89bbb2e670dd09a381692f88691726f0346f7fdc0fc1af9296da7da3c8e0e0dcc1195da0d800375e9a8352f810cd7cc80abf29492e3e12e6dc9101cb6e02"
+        }
+      ]
+    },
+    {
+      "name": "lucide-react",
+      "SPDXID": "SPDXRef-Package-lucide-react-1.97.0",
+      "versionInfo": "1.97.0",
+      "packageFileName": "node_modules/lucide-react",
+      "description": "A Lucide icon library package for React applications.",
+      "downloadLocation": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.97.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://lucide.dev",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lucide-react@1.97.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "dab414ae34cb0380b5933d2eedc1b54ea9ced3562cf343612c5bf45123c218b4d17373b881492462e78f932a310b5771369c74e4e896820bfbe96ce6d461b93f"
+        }
+      ]
+    },
+    {
+      "name": "maath",
+      "SPDXID": "SPDXRef-Package-maath-0.10.8",
+      "versionInfo": "0.10.8",
+      "packageFileName": "node_modules/maath",
+      "downloadLocation": "https://registry.npmjs.org/maath/-/maath-0.10.8.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/maath@0.10.8"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "b51bdb0c5d0f82acfef5751ae238df80043cfda3ca9907565e2945bb6b4ccb81968f834eb31f7d1e550b3b821e4447db3b76b4b00d78e43658caf5cf9326e6d2"
+        }
+      ]
+    },
+    {
+      "name": "magic-string",
+      "SPDXID": "SPDXRef-Package-magic-string-1.5.4",
+      "versionInfo": "1.5.4",
+      "packageFileName": "node_modules/magic-string",
+      "description": "Modify strings, generate sourcemaps",
+      "downloadLocation": "https://registry.npmjs.org/magic-string/-/magic-string-1.5.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/magic-string@1.5.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "877861f78b36837efa16fcf9f049b2428a6eeb2fa5c33945b75ea23127e19bc598f4d302c5b06ccd2fe7eafac553c1f065939cf8835ac8bfa4a938bac1c3ad3f"
+        }
+      ]
+    },
+    {
+      "name": "meshline",
+      "SPDXID": "SPDXRef-Package-meshline-3.3.1",
+      "versionInfo": "3.3.1",
+      "packageFileName": "node_modules/meshline",
+      "downloadLocation": "https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/meshline#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/meshline@3.3.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "fd3423f8975991e4943a5e4c93627b78b7184cb8909b6203ce6952bd89bba2fd796a711c0c9f76187aaa6b3c534ab79e3607e762edb892212fbefd1695b09d15"
+        }
+      ]
+    },
+    {
+      "name": "meshoptimizer",
+      "SPDXID": "SPDXRef-Package-meshoptimizer-1.1.1",
+      "versionInfo": "1.1.1",
+      "packageFileName": "node_modules/meshoptimizer",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "downloadLocation": "https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/zeux/meshoptimizer",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/meshoptimizer@1.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "a1114d58944303f593ad58fb356bea6b91ea135b7d3180e3d956968ab402cc20ab01dd861eba91fec41ecc2c625804cf36529371168f4473c9c084683c1029e6"
+        }
+      ]
+    },
+    {
+      "name": "nanoid",
+      "SPDXID": "SPDXRef-Package-nanoid-3.3.20",
+      "versionInfo": "3.3.20",
+      "packageFileName": "node_modules/nanoid",
+      "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator",
+      "downloadLocation": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/nanoid@3.3.20"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "b8a760d86dc63422909fd6f260ea716c6aab4f67c63b9291b7927ff1bde9a24f2b4faab119617a871332262118b407fe155c98b83f6145a0ea5f9b8f15827865"
+        }
+      ]
+    },
+    {
+      "name": "path-key",
+      "SPDXID": "SPDXRef-Package-path-key-3.1.1",
+      "versionInfo": "3.1.1",
+      "packageFileName": "node_modules/path-key",
+      "description": "Get the PATH environment variable key cross-platform",
+      "downloadLocation": "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/path-key@3.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "a2399e374a9dfb2d23b3312da18e3caf43deab97703049089423aee90e5fe3595f92cc17b8ab58ae18284e92e7c887079b6e1486ac7ee53aa6d889d2c0b844e9"
+        }
+      ]
+    },
+    {
+      "name": "picocolors",
+      "SPDXID": "SPDXRef-Package-picocolors-1.1.1",
+      "versionInfo": "1.1.1",
+      "packageFileName": "node_modules/picocolors",
+      "description": "The tiniest and the fastest library for terminal output formatting with ANSI colors",
+      "downloadLocation": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/picocolors@1.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "c5c787dac9e1b5be4cf658aa0ec984c39ea57b7efa993664117fe311bfd1c4d1727a036e97b78db250973fd1438ff2dcbb45fc284c8c71e3f69eda5a1eb0c454"
+        }
+      ]
+    },
+    {
+      "name": "picomatch",
+      "SPDXID": "SPDXRef-Package-picomatch-4.0.7",
+      "versionInfo": "4.0.7",
+      "packageFileName": "node_modules/picomatch",
+      "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.",
+      "downloadLocation": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/micromatch/picomatch",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/picomatch@4.0.7"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "a9c26ef3c436216a89b030f9dbd24a31dc069bf76f2275b81ef427470887f49b62849bf318eb1c0ed1c4df1d6904a794393cac43c91598b9c9da426eef285c18"
+        }
+      ]
+    },
+    {
+      "name": "playwright-core",
+      "SPDXID": "SPDXRef-Package-playwright-core-1.66.1",
+      "versionInfo": "1.66.1",
+      "packageFileName": "node_modules/playwright-core",
+      "description": "A high-level API to automate web browsers",
+      "downloadLocation": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://playwright.dev",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/playwright-core@1.66.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "94fe5e7c097e8185a29c0c58e7bc3d366af1f38286e714f1c0d90ca7ec328041555c72cb8d222856a46a5b40e02652dc4ddaf8a8e2a3ca2c8c6f7b4b1f124102"
+        }
+      ]
+    },
+    {
+      "name": "postcss",
+      "SPDXID": "SPDXRef-Package-postcss-8.5.35",
+      "versionInfo": "8.5.35",
+      "packageFileName": "node_modules/postcss",
+      "description": "Tool for transforming styles with JS plugins",
+      "downloadLocation": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://postcss.org/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/postcss@8.5.35"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "05c3b60084eb99c2cc4fd13a78f31e3c5d9bf3320eddb0d0af07288e7099167709d15e5c7484d2d3d4ce493ee68f5c26fe508230f9b0918517de4639cdd2e27c"
+        }
+      ]
+    },
+    {
+      "name": "potpack",
+      "SPDXID": "SPDXRef-Package-potpack-1.0.2",
+      "versionInfo": "1.0.2",
+      "packageFileName": "node_modules/potpack",
+      "description": "A tiny library for packing 2D rectangles (for sprite layouts)",
+      "downloadLocation": "https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://mapbox.github.io/potpack/",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/potpack@1.0.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "721a1cb5104857d10c4fd5860191e7dd5eedd19da9310ca5d04644ea915cffa9a5decb30ec395ffe800ebc5c239b51d5b2a7d037c19f785c89f9df2d473aae79"
+        }
+      ]
+    },
+    {
+      "name": "promise-worker-transferable",
+      "SPDXID": "SPDXRef-Package-promise-worker-transferable-1.0.4",
+      "versionInfo": "1.0.4",
+      "packageFileName": "node_modules/promise-worker-transferable",
+      "description": "Communicate with a Web Worker using Promises, allowing transferList",
+      "downloadLocation": "https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/terikon/promise-worker-transferable#readme",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/promise-worker-transferable@1.0.4"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6cdfb47a1127ad77f1576650bd4d8f7ad3b49f882a043e2e96adcc23558e3cb82beff320f72450917e7ed2fd6f6a0afbe194ec97b5edce56980e8d84b8279827"
+        }
+      ]
+    },
+    {
+      "name": "react",
+      "SPDXID": "SPDXRef-Package-react-19.3.1",
+      "versionInfo": "19.3.1",
+      "packageFileName": "node_modules/react",
+      "description": "React is a JavaScript library for building user interfaces.",
+      "downloadLocation": "https://registry.npmjs.org/react/-/react-19.3.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://react.dev/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react@19.3.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
+        }
+      ]
+    },
+    {
+      "name": "react-dom",
+      "SPDXID": "SPDXRef-Package-react-dom-19.3.1",
+      "versionInfo": "19.3.1",
+      "packageFileName": "node_modules/react-dom",
+      "description": "React package for working with the DOM.",
+      "downloadLocation": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://react.dev/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react-dom@19.3.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
+        }
+      ]
+    },
+    {
+      "name": "react-use-measure",
+      "SPDXID": "SPDXRef-Package-react-use-measure-2.1.7",
+      "versionInfo": "2.1.7",
+      "packageFileName": "node_modules/react-use-measure",
+      "description": "Utility to measure view bounds",
+      "downloadLocation": "https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/react-use-measure",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react-use-measure@2.1.7"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "2abbdc028d7723feb41e9c063b98e95bb13d0dfbac2b22cf2efb87954c8fe73aa79803e135ceaa4d18d442b7530039749693e90d5536fc6839d5494e1875db76"
+        }
+      ]
+    },
+    {
+      "name": "require-from-string",
+      "SPDXID": "SPDXRef-Package-require-from-string-2.0.2",
+      "versionInfo": "2.0.2",
+      "packageFileName": "node_modules/require-from-string",
+      "description": "Require module from string",
+      "downloadLocation": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/require-from-string@2.0.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5dfd2759ee91b1ece214cbbe029f5b8a251b9a996ae92f7fa7eef0ed85cffc904786b5030d48706bebc0372b9bbaa7d9593bde53ffc36151ac0c6ed128bfef13"
+        }
+      ]
+    },
+    {
+      "name": "rolldown",
+      "SPDXID": "SPDXRef-Package-rolldown-1.6.0",
+      "versionInfo": "1.6.0",
+      "packageFileName": "node_modules/rolldown",
+      "description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
+      "downloadLocation": "https://registry.npmjs.org/rolldown/-/rolldown-1.6.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://rolldown.rs/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/rolldown@1.6.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "1f40b9bc450a36749ff91136640c7854730e5fcb5a5955f04da4135d5be5b8ac49c9ec3f2017b22be5b3008a1b9380a457b4469316f8dd2567820a6c9383b731"
+        }
+      ]
+    },
+    {
+      "name": "scheduler",
+      "SPDXID": "SPDXRef-Package-scheduler-0.28.0",
+      "versionInfo": "0.28.0",
+      "packageFileName": "node_modules/scheduler",
+      "description": "Cooperative scheduler for the browser environment.",
+      "downloadLocation": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://react.dev/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/scheduler@0.28.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "8eea2b7c2988908c3cb53fa9e415d29ba3c98d017fc9c11898acb3511088b7f45a64884bf8fba56d0f58bb6cf51dd3890dda834e5c40d7ec4a0661d726c73303"
+        }
+      ]
+    },
+    {
+      "name": "shebang-command",
+      "SPDXID": "SPDXRef-Package-shebang-command-2.0.0",
+      "versionInfo": "2.0.0",
+      "packageFileName": "node_modules/shebang-command",
+      "description": "Get the command from a shebang",
+      "downloadLocation": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-command@2.0.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "907c6bdb366962d766acdd6a0e3aeb5ff675ad1d641bc0f1fa09292b51b87979af5ecc26704d614d6056614ce5ada630d7fc99a7a62e0d8efb62dbdb3747660c"
+        }
+      ]
+    },
+    {
+      "name": "shebang-regex",
+      "SPDXID": "SPDXRef-Package-shebang-regex-3.0.0",
+      "versionInfo": "3.0.0",
+      "packageFileName": "node_modules/shebang-regex",
+      "description": "Regular expression for matching a shebang line",
+      "downloadLocation": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/shebang-regex@3.0.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "efef9d161b5cc77df9dee05aabc0c347836ec417ad0730bb6503a19934089c711de9b4ab5dd884cb30af1b4ed9e3851874b4a1594c97b7933fca1cfc7a471bd4"
+        }
+      ]
+    },
+    {
+      "name": "source-map-js",
+      "SPDXID": "SPDXRef-Package-source-map-js-1.3.0",
+      "versionInfo": "1.3.0",
+      "packageFileName": "node_modules/source-map-js",
+      "description": "Generates and consumes source maps",
+      "downloadLocation": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/7rulnik/source-map-js",
+      "licenseDeclared": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/source-map-js@1.3.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "a5d5157c859c2b490280af37d626ea9190dc2fb23dce58e33aed134059c0f9f890eb2d4262a601ed19133871cee39146320e4ffccbe4ffee13a10ee001800be5"
+        }
+      ]
+    },
+    {
+      "name": "stats-gl",
+      "SPDXID": "SPDXRef-Package-stats-gl-2.4.2",
+      "versionInfo": "2.4.2",
+      "packageFileName": "node_modules/stats-gl",
+      "downloadLocation": "https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/RenaudRohlinger/stats-gl",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/stats-gl@2.4.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "8393bd074866f42be7337ebebfb485977f53ee198096fe78d6d53cd4c13c61e49bde2d4220fe7f41d0de481dc0d256b46ca347a71a70c4e551a36c054d8128b1"
+        }
+      ]
+    },
+    {
+      "name": "three",
+      "SPDXID": "SPDXRef-Package-three-0.170.0",
+      "versionInfo": "0.170.0",
+      "packageFileName": "node_modules/stats-gl/node_modules/three",
+      "description": "JavaScript 3D library",
+      "downloadLocation": "https://registry.npmjs.org/three/-/three-0.170.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://threejs.org/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/three@0.170.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "1502be2c4a587347c10fe27c83aa12132c8dce3a7e43b2acd42e7af1659aa0c44b5be4e434d5a67a759e1a0263575d3919dfa9ff6aa5d5972362f3623d9061b9"
+        }
+      ]
+    },
+    {
+      "name": "stats.js",
+      "SPDXID": "SPDXRef-Package-stats.js-0.17.0",
+      "versionInfo": "0.17.0",
+      "packageFileName": "node_modules/stats.js",
+      "description": "JavaScript Performance Monitor",
+      "downloadLocation": "https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/mrdoob/stats.js",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/stats.js@0.17.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "84d2b3f2986f60b3c471191e1b5aec1a65790a132328301653bfce24974312b3c13428505f10a8dd666eac6a6759cea066103310f15a775695832380347d6c33"
+        }
+      ]
+    },
+    {
+      "name": "suspend-react",
+      "SPDXID": "SPDXRef-Package-suspend-react-0.1.3",
+      "versionInfo": "0.1.3",
+      "packageFileName": "node_modules/suspend-react",
+      "description": "Integrate React Suspense into your apps",
+      "downloadLocation": "https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/suspend-react#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/suspend-react@0.1.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6aa95d2a05fd699aa9a03a777bcfc167c0e6ef1d69265faa23764ac433748bf2104d6530071fcc6a79a5549df0a30a9b9e8e9cd9b9a221fb3e526e8b6ec8c9c9"
+        }
+      ]
+    },
+    {
+      "name": "tailwindcss",
+      "SPDXID": "SPDXRef-Package-tailwindcss-4.3.5",
+      "versionInfo": "4.3.5",
+      "packageFileName": "node_modules/tailwindcss",
+      "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
+      "downloadLocation": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://tailwindcss.com",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tailwindcss@4.3.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "15c424f41b9f7e610724fd86d17981d92a6553568b4c8ee3d3b2ae9e4f94ef8372f978963adcd7cfd6ae8c567f6af9edc357b670ebffdcf920cdf950ee05f6bd"
+        }
+      ]
+    },
+    {
+      "name": "tapable",
+      "SPDXID": "SPDXRef-Package-tapable-2.3.6",
+      "versionInfo": "2.3.6",
+      "packageFileName": "node_modules/tapable",
+      "description": "Just a little module for plugins.",
+      "downloadLocation": "https://registry.npmjs.org/tapable/-/tapable-2.3.6.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/webpack/tapable",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tapable@2.3.6"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "3cbbf00551ce913f88de8d37b3cf194cd7fdc62775fbb912e6a18ac485d4b02f2211fa66bd1602ce9b4b89a8c37296d2f2d56631494015093d35d805d5451058"
+        }
+      ]
+    },
+    {
+      "name": "three",
+      "SPDXID": "SPDXRef-Package-three-0.188.0",
+      "versionInfo": "0.188.0",
+      "packageFileName": "node_modules/three",
+      "description": "JavaScript 3D library",
+      "downloadLocation": "https://registry.npmjs.org/three/-/three-0.188.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://threejs.org/",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/three@0.188.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "19a8af9aa8006a772177925cc37a95d8163a1f05a3909b180c8b86ecc1c534089516aac9263814b5947ec1f08d3487e859bee9146708e67cb0cdf7b2bc26a662"
+        }
+      ]
+    },
+    {
+      "name": "three-mesh-bvh",
+      "SPDXID": "SPDXRef-Package-three-mesh-bvh-0.8.3",
+      "versionInfo": "0.8.3",
+      "packageFileName": "node_modules/three-mesh-bvh",
+      "description": "A BVH implementation to speed up raycasting against three.js meshes.",
+      "downloadLocation": "https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/gkjohnson/three-mesh-bvh#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/three-mesh-bvh@0.8.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "e06e6505a17e8366ae297dcfd32ab1f8c242ea856deac07993e09c852e8e6f4aaf1f460886e524d5e62bee4b6c22963e6a56c2a84f34fc5550195d7dd0f9a202"
+        }
+      ]
+    },
+    {
+      "name": "three-stdlib",
+      "SPDXID": "SPDXRef-Package-three-stdlib-2.36.1",
+      "versionInfo": "2.36.1",
+      "packageFileName": "node_modules/three-stdlib",
+      "description": "stand-alone library of threejs examples",
+      "downloadLocation": "https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/three-stdlib",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/three-stdlib@2.36.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5f2190ac598d4393bf2282a6e79e9fb702ac060d754c86f7d35301e5d58d89cce240112cda0de0b4e6087fba4588b6b4cc8da053086d0a3bfd7e68e7c4a6750a"
+        }
+      ]
+    },
+    {
+      "name": "fflate",
+      "SPDXID": "SPDXRef-Package-fflate-0.6.11",
+      "versionInfo": "0.6.11",
+      "packageFileName": "node_modules/three-stdlib/node_modules/fflate",
+      "description": "High performance (de)compression in an 8kB package",
+      "downloadLocation": "https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://101arrowz.github.io/fflate",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fflate@0.6.11"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "dc9c841561a3167ef31e6a1af7ecc6d41996ed7da891c98007ed029eef5415b56cfe30819e5d80f28d3ae599578b0d78e4adde04cdee2eeceb6170b444aede0e"
+        }
+      ]
+    },
+    {
+      "name": "tinyglobby",
+      "SPDXID": "SPDXRef-Package-tinyglobby-0.2.17",
+      "versionInfo": "0.2.17",
+      "packageFileName": "node_modules/tinyglobby",
+      "description": "A fast and minimal alternative to globby and fast-glob",
+      "downloadLocation": "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://superchupu.dev/tinyglobby",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tinyglobby@0.2.17"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "c1747f758a5ca8a99f5a911d66388a24ec023459dd0f40cc9eb5bf7188d51adb449017d581c2c51e836b963e3b9a339589cf72c8dbbae5a96c805e0d4324dada"
+        }
+      ]
+    },
+    {
+      "name": "troika-three-text",
+      "SPDXID": "SPDXRef-Package-troika-three-text-0.52.5",
+      "versionInfo": "0.52.5",
+      "packageFileName": "node_modules/troika-three-text",
+      "description": "SDF-based text rendering for Three.js",
+      "downloadLocation": "https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/troika-three-text@0.52.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "472de346189cf69cdc63825db92bd14720e654e4aa116d7d813e2fb4af9a0a23cd55c0e59a4c6f186d186c5777e914c3ab5c04c4eba95e7bcd17f8f5a221c70c"
+        }
+      ]
+    },
+    {
+      "name": "troika-three-utils",
+      "SPDXID": "SPDXRef-Package-troika-three-utils-0.52.5",
+      "versionInfo": "0.52.5",
+      "packageFileName": "node_modules/troika-three-utils",
+      "description": "Various utilities related to Three.js",
+      "downloadLocation": "https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/troika-three-utils@0.52.5"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5ac78f6dc5fc46d7e27517ecc4ad5e0990a317cd590f300a1c7fdebcbb3485d576c29a026f4bc0ac664777374e26b492de4e337ddb5b28368187cfa9864ad89f"
+        }
+      ]
+    },
+    {
+      "name": "troika-worker-utils",
+      "SPDXID": "SPDXRef-Package-troika-worker-utils-0.52.0",
+      "versionInfo": "0.52.0",
+      "packageFileName": "node_modules/troika-worker-utils",
+      "description": "Utilities for executing code in Web Workers",
+      "downloadLocation": "https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/troika-worker-utils@0.52.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "5b50a9bd31f291a3c7e5baefe551cb7d0a3d0f5398ba8d1c481114405153fe7054cccf220fa2eadbfb601bf7f539e95b012d56b5a4cf433139b8ce3d7a09e783"
+        }
+      ]
+    },
+    {
+      "name": "tunnel-rat",
+      "SPDXID": "SPDXRef-Package-tunnel-rat-0.1.2",
+      "versionInfo": "0.1.2",
+      "packageFileName": "node_modules/tunnel-rat",
+      "description": "non gratum anus rodentum",
+      "downloadLocation": "https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/tunnel-rat#readme",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/tunnel-rat@0.1.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "951e551e690f873761accd3dda52369c00ac2cee10b9b174ff2a0e8735fb73ec08a5b3751a31cdcc273dd50969c418be727c7cbd527e52beaf2f9704a103c5a5"
+        }
+      ]
+    },
+    {
+      "name": "zustand",
+      "SPDXID": "SPDXRef-Package-zustand-4.5.7",
+      "versionInfo": "4.5.7",
+      "packageFileName": "node_modules/tunnel-rat/node_modules/zustand",
+      "description": "🐻 Bear necessities for state management in React",
+      "downloadLocation": "https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/zustand",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/zustand@4.5.7"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697"
+        }
+      ]
+    },
+    {
+      "name": "typescript",
+      "SPDXID": "SPDXRef-Package-typescript-5.9.3",
+      "versionInfo": "5.9.3",
+      "packageFileName": "node_modules/typescript",
+      "description": "TypeScript is a language for application scale JavaScript development",
+      "downloadLocation": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://www.typescriptlang.org/",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/typescript@5.9.3"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b"
+        }
+      ]
+    },
+    {
+      "name": "use-sync-external-store",
+      "SPDXID": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "versionInfo": "1.7.0",
+      "packageFileName": "node_modules/use-sync-external-store",
+      "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks.",
+      "downloadLocation": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/use-sync-external-store@1.7.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "e8bf847a280731085d6883cd20550ac1f5894b058543c8096c9d832ceb39b0321e813c11f5f471be7337b9c8872a3219845cfe280bf67a6856311bc398c718f0"
+        }
+      ]
+    },
+    {
+      "name": "utility-types",
+      "SPDXID": "SPDXRef-Package-utility-types-3.11.0",
+      "versionInfo": "3.11.0",
+      "packageFileName": "node_modules/utility-types",
+      "description": "Utility Types Collection for TypeScript",
+      "downloadLocation": "https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/piotrwitek/utility-types",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/utility-types@3.11.0"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "e99ecc6b66951168ac68be93bc10b2ecff2b9b62d0a0fbfa749ede7086888b11dcc1f6c9d31ee659d6dcc2520ce48190c4f6521587aa442aa538e78aa0960c93"
+        }
+      ]
+    },
+    {
+      "name": "vite",
+      "SPDXID": "SPDXRef-Package-vite-8.4.6",
+      "versionInfo": "8.4.6",
+      "packageFileName": "node_modules/vite",
+      "description": "Native-ESM powered web dev build tool",
+      "downloadLocation": "https://registry.npmjs.org/vite/-/vite-8.4.6.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://vite.dev",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vite@8.4.6"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "6f5cf4cc425b901d3765ec39881d490611038dfba4b7f5bca523327defa7917b7a1f912dc2cf1030daeea67bb6fac6efcbccf01e65bb1dee3b0eb6174a0a5d03"
+        }
+      ]
+    },
+    {
+      "name": "webgl-constants",
+      "SPDXID": "SPDXRef-Package-webgl-constants-1.1.1",
+      "versionInfo": "1.1.1",
+      "packageFileName": "node_modules/webgl-constants",
+      "description": "Complete set of constants as specified in the WebGL, WebGL2 and extension spec.",
+      "downloadLocation": "https://registry.npmjs.org/webgl-constants/-/webgl-constants-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/webgl-constants@1.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "2e40572a3539afdbc05bb19cbb74f9bbee5cbd2be1e56c0835daf40bef63a73541e357234003f978f02b0ed93f58761d563d0679f0a033bdc103b16522236d76"
+        }
+      ]
+    },
+    {
+      "name": "webgl-sdf-generator",
+      "SPDXID": "SPDXRef-Package-webgl-sdf-generator-1.1.1",
+      "versionInfo": "1.1.1",
+      "packageFileName": "node_modules/webgl-sdf-generator",
+      "description": "WebGL-accelerated signed distance field generation for 2D paths",
+      "downloadLocation": "https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/webgl-sdf-generator@1.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "f59d0970c4c5c5e13e6f6c752c94dd9da4fcad3f1a129ecc57190dc28c9c366256c0f773a17ccc87406325287f00414ff8a3d8654962f35e21f1b2591486768c"
+        }
+      ]
+    },
+    {
+      "name": "which",
+      "SPDXID": "SPDXRef-Package-which-2.0.2",
+      "versionInfo": "2.0.2",
+      "packageFileName": "node_modules/which",
+      "description": "Like which(1) unix command. Find the first instance of an executable in the PATH.",
+      "downloadLocation": "https://registry.npmjs.org/which/-/which-2.0.2.tgz",
+      "filesAnalyzed": false,
+      "homepage": "NOASSERTION",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/which@2.0.2"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "04b2374e5d535b73ef97bd25df2ab763ae22f9ac29c17aac181616924a8cb676d782b303fb28fbae15b492e103c7325a6171a3116e6881aa4a34c10a34c8e26c"
+        }
+      ]
+    },
+    {
+      "name": "zustand",
+      "SPDXID": "SPDXRef-Package-zustand-5.1.1",
+      "versionInfo": "5.1.1",
+      "packageFileName": "node_modules/zustand",
+      "description": "🐻 Bear necessities for state management in React",
+      "downloadLocation": "https://registry.npmjs.org/zustand/-/zustand-5.1.1.tgz",
+      "filesAnalyzed": false,
+      "homepage": "https://github.com/pmndrs/zustand",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/zustand@5.1.1"
+        }
+      ],
+      "checksums": [
+        {
+          "algorithm": "SHA512",
+          "checksumValue": "80569039903dd9b17b71d877cdd88beba5eeded5cfaa2493cc299005462a1b0c0e684517fa484ac897d8e2649ab883ae6767c9edfd36ae85931811706b96b472"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-lucide-react-1.97.0",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-dom-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-dom-19.3.0",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-vitejs.plugin-react-6.4.0",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-playwright-core-1.66.1",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-typescript-5.9.3",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-vite-8.4.6",
+      "relatedSpdxElement": "SPDXRef-Package-wedotiny.voxellab-0.1.0",
+      "relationshipType": "DEV_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.sourcemap-codec-1.6.0",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.gen-mapping-0.3.13",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.trace-mapping-0.3.31",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.gen-mapping-0.3.13",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.gen-mapping-0.3.13",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.remapping-2.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.trace-mapping-0.3.31",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.remapping-2.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.resolve-uri-3.1.3",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.trace-mapping-0.3.31",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.sourcemap-codec-1.6.0",
+      "relatedSpdxElement": "SPDXRef-Package-jridgewell.trace-mapping-0.3.31",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-monogrid.gainmap-js-3.7.5",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-promise-worker-transferable-1.0.4",
+      "relatedSpdxElement": "SPDXRef-Package-monogrid.gainmap-js-3.7.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-dom-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-babel.runtime-7.29.20",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-mediapipe.tasks-vision-0.10.17",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-monogrid.gainmap-js-3.7.5",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-gesture.react-10.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-camera-controls-3.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-cross-env-7.0.3",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-detect-gpu-5.0.70",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-glsl-noise-0.0.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-hls.js-1.7.5",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-maath-0.10.8",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-meshline-3.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-stats-gl-2.4.2",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-stats.js-0.17.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-suspend-react-0.1.3",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-mesh-bvh-0.8.3",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tunnel-rat-0.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-utility-types-3.11.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-zustand-5.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.drei-10.7.9",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-dom-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-babel.runtime-7.29.20",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.webxr-0.5.24",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-base64-js-1.5.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-buffer-6.0.3",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-its-fine-2.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-use-measure-2.1.7",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-scheduler-0.28.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-suspend-react-0.1.3",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-zustand-5.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-three.fiber-9.8.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.remapping-2.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-enhanced-resolve-5.27.3",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jiti-2.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-lightningcss-1.33.0",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-magic-string-1.5.4",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-source-map-js-1.3.0",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss.oxide-linux-x64-gnu-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-4.3.5",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-4.3.5",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-napi-rs.wasm-runtime-1.2.2",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.core-1.11.3",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.runtime-1.11.3",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tybys.wasm-util-0.10.3",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.wasi-threads-1.2.3",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tslib-2.8.1",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.oxide-wasm32-wasi-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.wasi-threads-1.2.3",
+      "relatedSpdxElement": "SPDXRef-Package-emnapi.core-1.11.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tslib-2.8.1",
+      "relatedSpdxElement": "SPDXRef-Package-emnapi.core-1.11.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tslib-2.8.1",
+      "relatedSpdxElement": "SPDXRef-Package-emnapi.runtime-1.11.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tslib-2.8.1",
+      "relatedSpdxElement": "SPDXRef-Package-emnapi.wasi-threads-1.2.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.core-1.11.3",
+      "relatedSpdxElement": "SPDXRef-Package-napi-rs.wasm-runtime-1.2.2",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-emnapi.runtime-1.11.3",
+      "relatedSpdxElement": "SPDXRef-Package-napi-rs.wasm-runtime-1.2.2",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tybys.wasm-util-0.10.3",
+      "relatedSpdxElement": "SPDXRef-Package-napi-rs.wasm-runtime-1.2.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tslib-2.8.1",
+      "relatedSpdxElement": "SPDXRef-Package-tybys.wasm-util-0.10.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-vite-8.4.6",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss.oxide-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tailwindcss.node-4.3.5",
+      "relatedSpdxElement": "SPDXRef-Package-tailwindcss.vite-4.3.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-csstype-3.2.4",
+      "relatedSpdxElement": "SPDXRef-Package-types.react-19.3.4",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-types.react-dom-19.3.0",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-types.react-reconciler-0.28.9",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-dimforge.rapier3d-compat-0.21.0",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tweenjs.tween.js-23.1.3",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.stats.js-0.17.4",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.webxr-0.5.24",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fflate-0.8.4",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-meshoptimizer-1.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-types.three-0.188.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-use-gesture.react-10.3.1",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-gesture.core-10.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-use-gesture.react-10.3.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-vite-8.4.6",
+      "relatedSpdxElement": "SPDXRef-Package-vitejs.plugin-react-6.4.0",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-rolldown.pluginutils-1.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-vitejs.plugin-react-6.4.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-require-from-string-2.0.2",
+      "relatedSpdxElement": "SPDXRef-Package-bidi-js-1.1.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-base64-js-1.5.1",
+      "relatedSpdxElement": "SPDXRef-Package-buffer-6.0.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-ieee754-1.2.1",
+      "relatedSpdxElement": "SPDXRef-Package-buffer-6.0.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-camera-controls-3.1.2",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-cross-spawn-7.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-cross-env-7.0.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-path-key-3.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-cross-spawn-7.1.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-shebang-command-2.0.0",
+      "relatedSpdxElement": "SPDXRef-Package-cross-spawn-7.1.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-which-2.0.2",
+      "relatedSpdxElement": "SPDXRef-Package-cross-spawn-7.1.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-webgl-constants-1.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-detect-gpu-5.0.70",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-graceful-fs-4.2.12",
+      "relatedSpdxElement": "SPDXRef-Package-enhanced-resolve-5.27.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tapable-2.3.6",
+      "relatedSpdxElement": "SPDXRef-Package-enhanced-resolve-5.27.3",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-picomatch-4.0.7",
+      "relatedSpdxElement": "SPDXRef-Package-fdir-6.5.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-its-fine-2.1.1",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-reconciler-0.28.9",
+      "relatedSpdxElement": "SPDXRef-Package-its-fine-2.1.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-immediate-3.0.6",
+      "relatedSpdxElement": "SPDXRef-Package-lie-3.3.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-detect-libc-2.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-lightningcss-1.33.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-lightningcss-linux-x64-gnu-1.33.0",
+      "relatedSpdxElement": "SPDXRef-Package-lightningcss-1.33.0",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-lucide-react-1.97.0",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-lucide-react-1.97.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-maath-0.10.8",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-maath-0.10.8",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jridgewell.sourcemap-codec-1.6.0",
+      "relatedSpdxElement": "SPDXRef-Package-magic-string-1.5.4",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-meshline-3.3.1",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-nanoid-3.3.20",
+      "relatedSpdxElement": "SPDXRef-Package-postcss-8.5.35",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-picocolors-1.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-postcss-8.5.35",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-source-map-js-1.3.0",
+      "relatedSpdxElement": "SPDXRef-Package-postcss-8.5.35",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-is-promise-2.2.2",
+      "relatedSpdxElement": "SPDXRef-Package-promise-worker-transferable-1.0.4",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-lie-3.3.0",
+      "relatedSpdxElement": "SPDXRef-Package-promise-worker-transferable-1.0.4",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-dom-19.3.1",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-scheduler-0.28.0",
+      "relatedSpdxElement": "SPDXRef-Package-react-dom-19.3.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-use-measure-2.1.7",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-dom-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-react-use-measure-2.1.7",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-oxc-project.types-0.164.0",
+      "relatedSpdxElement": "SPDXRef-Package-rolldown-1.6.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-rolldown.pluginutils-1.1.2",
+      "relatedSpdxElement": "SPDXRef-Package-rolldown-1.6.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-rolldown.binding-linux-x64-gnu-1.6.0",
+      "relatedSpdxElement": "SPDXRef-Package-rolldown-1.6.0",
+      "relationshipType": "OPTIONAL_DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-shebang-regex-3.0.0",
+      "relatedSpdxElement": "SPDXRef-Package-shebang-command-2.0.0",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-stats-gl-2.4.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.170.0",
+      "relatedSpdxElement": "SPDXRef-Package-stats-gl-2.4.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-suspend-react-0.1.3",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-three-mesh-bvh-0.8.3",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.draco3d-1.4.10",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.offscreencanvas-2019.7.3",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.webxr-0.5.24",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-draco3d-1.5.9",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fflate-0.6.11",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-potpack-1.0.2",
+      "relatedSpdxElement": "SPDXRef-Package-three-stdlib-2.36.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-fdir-6.5.0",
+      "relatedSpdxElement": "SPDXRef-Package-tinyglobby-0.2.17",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-picomatch-4.0.7",
+      "relatedSpdxElement": "SPDXRef-Package-tinyglobby-0.2.17",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-bidi-js-1.1.0",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-troika-three-utils-0.52.5",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-troika-worker-utils-0.52.0",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-webgl-sdf-generator-1.1.1",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-text-0.52.5",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-three-0.188.0",
+      "relatedSpdxElement": "SPDXRef-Package-troika-three-utils-0.52.5",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-zustand-4.5.7",
+      "relatedSpdxElement": "SPDXRef-Package-tunnel-rat-0.1.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-4.5.7",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-4.5.7",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-4.5.7",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "relationshipType": "PREREQUISITE_FOR"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-jiti-2.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-lightningcss-1.33.0",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-picomatch-4.0.7",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-postcss-8.5.35",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-rolldown-1.6.0",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-tinyglobby-0.2.17",
+      "relatedSpdxElement": "SPDXRef-Package-vite-8.4.6",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-isexe-2.0.0",
+      "relatedSpdxElement": "SPDXRef-Package-which-2.0.2",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-types.react-19.3.4",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-5.1.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-react-19.3.1",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-5.1.1",
+      "relationshipType": "DEPENDENCY_OF"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-use-sync-external-store-1.7.0",
+      "relatedSpdxElement": "SPDXRef-Package-zustand-5.1.1",
+      "relationshipType": "DEPENDENCY_OF"
+    }
+  ]
+}

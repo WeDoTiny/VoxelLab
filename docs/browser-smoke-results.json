@@ -1,0 +1,5 @@
+{
+  "status": "NOT_RUN",
+  "reason": "The environment's /usr/bin/chromium wrapper could not find /usr/lib/chromium/chromium. Official Playwright Chromium headless-shell download received HTTP 403. No actual browser/UI run or screenshot could be produced in this environment.",
+  "remaining": ["exercise WebGL fallback and browser-native downloads with tests/browser-smoke.mjs on an actual browser", "physical WebGL2 rendering and GPU measurement on target hardware"]
+}
